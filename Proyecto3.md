@@ -6,3 +6,4 @@
 <img width="1065" height="608" alt="image" src="https://github.com/user-attachments/assets/18d1e5dc-340e-412a-b969-8ff4e3b759ae" />
 <img width="957" height="507" alt="image" src="https://github.com/user-attachments/assets/9eb4177f-34a0-4ed9-9f87-1ffd9ec71db9" />
 <img width="1911" height="714" alt="image" src="https://github.com/user-attachments/assets/d9913660-8e66-4918-99ea-cd38da2b3e64" />
+ponme un comentario si me falta algo profe
