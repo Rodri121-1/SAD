@@ -11,4 +11,8 @@
 <img width="694" height="881" alt="image" src="https://github.com/user-attachments/assets/97e8ed08-71ae-4ce1-9ca2-e26cf98c2362" />
 <img width="604" height="234" alt="Captura de pantalla 2026-12-17 135431" src="https://github.com/user-attachments/assets/077f2296-9eb7-47c5-84e4-b875aea3646c" />
 <img width="659" height="781" alt="Captura de pantalla 2026-12-17 135440" src="https://github.com/user-attachments/assets/a10ad762-d13e-4a1e-bef9-1a2681e099de" />
+"no Pude ir el viernes asique lo hice desde casa"
+<img width="640" height="384" alt="image" src="https://github.com/user-attachments/assets/9deb08fe-abb5-4261-b17f-fc9d463161e4" />
+<img width="1838" height="455" alt="image" src="https://github.com/user-attachments/assets/23386048-4da6-4222-bccc-ded2ac609a1f" />
+<img width="1914" height="520" alt="image" src="https://github.com/user-attachments/assets/d6cbc42d-ec0a-4f2a-b64b-b62f44317f8f" />
 
